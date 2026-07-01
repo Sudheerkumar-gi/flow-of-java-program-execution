@@ -14,7 +14,7 @@ class Program{
         private static double fee;
         Program(int a, double fee){
             this.a=a;
-            this.fee=fee;
+            Program.fee=fee;
             System.out.println("Constructor block");
         }
         static{
